@@ -1,0 +1,27 @@
+[
+  {
+    "Id": "1",
+    "Nome": "Casado (a)",
+    "Ativo": true
+  },
+  {
+    "Id": "2",
+    "Nome": "Divorciado (a)",
+    "Ativo": true
+  },
+  {
+    "Id": "3",
+    "Nome": "Separado (a)",
+    "Ativo": true
+  },
+  {
+    "Id": "4",
+    "Nome": "Solteiro (a)",
+    "Ativo": true
+  },
+  {
+    "Id": "5",
+    "Nome": "Vi\u00FAvo (a)",
+    "Ativo": true
+  }
+]

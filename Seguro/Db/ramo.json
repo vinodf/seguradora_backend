@@ -1,0 +1,23 @@
+[
+  {
+    "Id": "1",
+    "Nome": "0623 - Resp. C. T. Interestadual e Internacional RCOnibus",
+    "Ativo": true,
+    "Codigoi4pro": "39",
+    "Codigoi4proProduto": "326"
+  },
+  {
+    "Id": "2",
+    "Nome": "0628 - Resp. Civil Facultativa Ve\u00EDculos RCFV Onibus",
+    "Ativo": true,
+    "Codigoi4pro": "40",
+    "Codigoi4proProduto": "327"
+  },
+  {
+    "Id": "3",
+    "Nome": "TESTE",
+    "Ativo": false,
+    "Codigoi4pro": "01",
+    "Codigoi4proProduto": "011"
+  }
+]

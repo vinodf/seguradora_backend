@@ -1,0 +1,20 @@
+[
+  {
+    "Id": "1",
+    "Nome": "Seguro Novo",
+    "Ativo": true,
+    "Codigoi4pro": "3"
+  },
+  {
+    "Id": "2",
+    "Nome": "Renova\u00E7\u00E3o Essor",
+    "Ativo": true,
+    "Codigoi4pro": "1"
+  },
+  {
+    "Id": "3",
+    "Nome": "Renova\u00E7\u00E3o Cong\u00EAnere",
+    "Ativo": false,
+    "Codigoi4pro": "2"
+  }
+]

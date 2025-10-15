@@ -1,0 +1,66 @@
+[
+  {
+    "Id": "1",
+    "Nome": "Federal - ANTT",
+    "Ativo": true,
+    "RamoId": "1",
+    "Ramo": null,
+    "OrgaosReguladores": []
+  },
+  {
+    "Id": "2",
+    "Nome": "Estadual",
+    "Ativo": true,
+    "RamoId": "2",
+    "Ramo": null,
+    "OrgaosReguladores": []
+  },
+  {
+    "Id": "3",
+    "Nome": "Municipal",
+    "Ativo": true,
+    "RamoId": "2",
+    "Ramo": null,
+    "OrgaosReguladores": []
+  },
+  {
+    "Id": "4",
+    "Nome": "Isento de Registro",
+    "Ativo": true,
+    "RamoId": "2",
+    "Ramo": null,
+    "OrgaosReguladores": []
+  },
+  {
+    "Id": "5",
+    "Nome": "ANTT - Internacional",
+    "Ativo": false,
+    "RamoId": "2",
+    "Ramo": null,
+    "OrgaosReguladores": []
+  },
+  {
+    "Id": "6",
+    "Nome": "TESTE FAT",
+    "Ativo": true,
+    "RamoId": "2",
+    "Ramo": null,
+    "OrgaosReguladores": []
+  },
+  {
+    "Id": "7",
+    "Nome": "TESTE 2",
+    "Ativo": false,
+    "RamoId": "1",
+    "Ramo": null,
+    "OrgaosReguladores": []
+  },
+  {
+    "Id": "8",
+    "Nome": "NOVO",
+    "Ativo": false,
+    "RamoId": "1",
+    "Ramo": null,
+    "OrgaosReguladores": []
+  }
+]

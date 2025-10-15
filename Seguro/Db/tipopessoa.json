@@ -1,0 +1,14 @@
+[
+  {
+    "Id": "1",
+    "Nome": "F\u00EDsica",
+    "Codigoi4pro": 1,
+    "Ativo": true
+  },
+  {
+    "Id": "2",
+    "Nome": "Jur\u00EDdica - Empresa Privada",
+    "Codigoi4pro": 2,
+    "Ativo": true
+  }
+]

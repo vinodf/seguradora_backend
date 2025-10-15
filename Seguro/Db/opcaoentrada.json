@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "1",
+    "Nome": "05 DIAS DA VIG\u00CANCIA",
+    "FC": "N\u00E3o",
+    "Ativo": true
+  },
+  {
+    "Id": "2",
+    "Nome": "10 DIAS DA VIG\u00CANCIA",
+    "FC": "N\u00E3o",
+    "Ativo": false
+  },
+  {
+    "Id": "3",
+    "Nome": "12 DIAS DA VIG\u00CANCIA",
+    "FC": "N\u00E3o",
+    "Ativo": false
+  },
+  {
+    "Id": "4",
+    "Nome": "FC AVULSA\t",
+    "FC": "Sim",
+    "Ativo": false
+  }
+]

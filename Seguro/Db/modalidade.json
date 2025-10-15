@@ -1,0 +1,22 @@
+[
+  {
+    "Id": "1",
+    "Nome": "Anual Carn\u00EA",
+    "Ativo": true
+  },
+  {
+    "Id": "2",
+    "Nome": "Faturamento Mensal",
+    "Ativo": true
+  },
+  {
+    "Id": "3",
+    "Nome": "Prazo Curto",
+    "Ativo": true
+  },
+  {
+    "Id": "4",
+    "Nome": "Pr\u00F3-Rata",
+    "Ativo": true
+  }
+]
